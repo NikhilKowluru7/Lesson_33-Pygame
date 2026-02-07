@@ -8,6 +8,7 @@ aang_image = pygame.transform.scale(pygame.image.load("Aang_new_render.jpeg").co
 aang_rect = aang_image.get_rect(center=(SCREEN_WIDTH//2,SCREEN_HEIGHT//2-30))
 text = pygame.font.Font(None,36).render("Hello Aang",True,pygame.Color("black"))
 text_rect = text.get_rect(center=(SCREEN_WIDTH//2,SCREEN_HEIGHT//2+110))
+
 def game_loop():
     clock = pygame.time.Clock()
     running = True
